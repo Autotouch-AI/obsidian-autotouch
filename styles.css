@@ -1,0 +1,48 @@
+.autotouch-modal-query {
+	color: var(--text-muted);
+	font-size: var(--font-ui-small);
+	margin-top: 0;
+	margin-bottom: var(--size-4-3);
+}
+
+.autotouch-modal-section {
+	margin-top: var(--size-4-3);
+	margin-bottom: var(--size-4-3);
+}
+
+.autotouch-modal-section h3 {
+	margin-top: 0;
+	margin-bottom: var(--size-4-2);
+	font-size: var(--font-ui-medium);
+}
+
+.autotouch-record-card {
+	background-color: var(--background-secondary);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-s);
+	padding: var(--size-4-2) var(--size-4-3);
+	margin-bottom: var(--size-4-2);
+}
+
+.autotouch-record-title {
+	font-weight: var(--font-semibold);
+	color: var(--text-normal);
+}
+
+.autotouch-record-meta {
+	color: var(--text-muted);
+	font-size: var(--font-ui-small);
+	margin-top: var(--size-2-1);
+}
+
+.autotouch-empty {
+	color: var(--text-muted);
+	font-style: italic;
+}
+
+.autotouch-modal-actions {
+	display: flex;
+	justify-content: flex-end;
+	gap: var(--size-4-2);
+	margin-top: var(--size-4-4);
+}

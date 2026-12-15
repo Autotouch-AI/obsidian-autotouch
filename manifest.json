@@ -1,0 +1,10 @@
+{
+	"id": "autotouch-ai",
+	"name": "Autotouch AI",
+	"version": "0.1.0",
+	"minAppVersion": "1.4.0",
+	"description": "Verify your Autotouch API key and look up leads or companies from selected text in your notes.",
+	"author": "Autotouch AI",
+	"authorUrl": "https://www.autotouch.ai",
+	"isDesktopOnly": false
+}

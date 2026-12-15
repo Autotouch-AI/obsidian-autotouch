@@ -1,0 +1,14 @@
+# npm
+node_modules/
+npm-debug.log*
+
+# Build output (attached to GitHub Releases)
+main.js
+*.js.map
+
+# Local plugin data
+data.json
+
+# OS files
+.DS_Store
+Thumbs.db
